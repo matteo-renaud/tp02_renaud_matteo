@@ -1,0 +1,18 @@
+<p-card class="text-center flex justify-content-center lg:col-6 lg:col-offset-3 col-12 shadow-4">
+    <ng-template #header>
+        <h1>Récapitulatif</h1>
+    </ng-template>
+    
+    <p>Titre : {{pollution?.titre}}</p>
+    <p>Type pollution : {{pollution?.typePollution}}</p>
+    <p>Description : {{pollution?.description}}</p>
+    <p>Date observation : {{pollution?.dateObservation  | date:'dd/MM/yyyy' }}</p>
+    <p>Lieu : {{pollution?.lieu}}</p>
+    <p>Latitude : {{pollution?.latitude}}</p>
+    <p>Longitude : {{pollution?.longitude}}</p>
+
+    @if(pollution?.image != null) {
+        <p-image [src]="imageBase64" class="h-10rem" preview></p-image>
+    }
+
+</p-card>

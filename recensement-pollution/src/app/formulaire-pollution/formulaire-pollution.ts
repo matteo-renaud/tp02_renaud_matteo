@@ -2,28 +2,28 @@ import { Component } from '@angular/core';
 import { TypePollution } from '../model/type-pollution';
 import { FormControl, FormGroup, FormsModule, Validators } from '@angular/forms';
 import { Card } from 'primeng/card';
-import { InputText, InputTextModule } from 'primeng/inputtext';
-import { TextareaModule } from 'primeng/textarea';
-import { DatePickerModule } from 'primeng/datepicker';
-import { InputNumberModule } from 'primeng/inputnumber';
-import { FileUploadModule } from 'primeng/fileupload';
-import { ButtonModule } from 'primeng/button';
+import { InputText } from 'primeng/inputtext';
+import { Textarea } from 'primeng/textarea';
+import { DatePicker } from 'primeng/datepicker';
+import { InputNumber } from 'primeng/inputnumber';
+import { FileUpload } from 'primeng/fileupload';
+import { Button} from 'primeng/button';
 import { HttpClientModule } from '@angular/common/http';
 import { ReactiveFormsModule } from '@angular/forms';
-import { SelectModule } from 'primeng/select';
+import { Select } from 'primeng/select';
 import { Pollution } from '../model/pollution';
 import { RecapitulatifPollution } from '../recapitulatif-pollution/recapitulatif-pollution';
-import { ToastModule } from 'primeng/toast';
+import { Toast } from 'primeng/toast';
 import { MessageService } from 'primeng/api';
 import { Message } from 'primeng/message';
 
 @Component({
   selector: 'app-formulaire-pollution',
-  imports: [Card, RecapitulatifPollution, ToastModule, 
-    FormsModule,InputTextModule, ReactiveFormsModule, 
-    HttpClientModule, InputText, SelectModule, Message,
-    TextareaModule, DatePickerModule, InputNumberModule, 
-    FileUploadModule, ButtonModule],
+  imports: [Card, RecapitulatifPollution, Toast, 
+    FormsModule, ReactiveFormsModule, 
+    HttpClientModule, InputText, Select, Message,
+    Textarea, DatePicker, InputNumber, 
+    FileUpload, Button],
   templateUrl: './formulaire-pollution.html',
   styleUrl: './formulaire-pollution.css',
   standalone: true,

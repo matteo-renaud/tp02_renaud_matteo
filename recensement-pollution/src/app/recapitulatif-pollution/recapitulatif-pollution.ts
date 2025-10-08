@@ -1,12 +1,12 @@
 import { Component, Input } from '@angular/core';
 import { Pollution } from '../model/pollution';
-import { CardModule } from 'primeng/card';
-import { ImageModule } from 'primeng/image';
+import { Card } from 'primeng/card';
+import { Image } from 'primeng/image';
 import { DatePipe } from '@angular/common';
 
 @Component({
   selector: 'app-recapitulatif-pollution',
-  imports: [CardModule, ImageModule, DatePipe],
+  imports: [Card, Image, DatePipe],
   templateUrl: './recapitulatif-pollution.html',
   styleUrl: './recapitulatif-pollution.css'
 })
